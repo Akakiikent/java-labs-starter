@@ -12,7 +12,6 @@ import java.util.TreeSet;
 public class TaskAnalytics {
 
     public static Map<String, Integer> countByStatus(List<ProjectTask> tasks) {
-        // TreeMap: ключ (статус) уникален и вывод идёт по алфавиту
         Map<String, Integer> result = new TreeMap<>();
         for (ProjectTask task : tasks) {
             String status = task.getStatus();
